@@ -1,22 +1,15 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ZanderMullins/ZanderMullins/main/assets/zandermullins-line-512.png" width="160" alt="Zander Mullins">
-</p>
-
 # Zander Mullins
 
-Building in public under my real name. I vibe-code games, private servers, OS prototypes, and AI tools — and ship them.
+Building at [failure.fail](https://failure.fail).
 
-**Founder, [failure.fail](https://failure.fail)** · Singapore
+## Spool Computer
 
-## Currently
+[Spool Computer](https://github.com/ZanderMullins/spool-computer) - a chat harness where each account gets a persistent Linux VPS for files, apps, and background services. Bring subscription-backed local agents and external cloud agents into one conversation, and hand artifacts between them.
 
-- Building under [@failure-fail](https://github.com/failure-fail) — the org behind failure.fail experiments
-- Private-server revivals and in-house games, live on our own backend
-- OS prototypes, AI agents, and a lot of TypeScript, Bun, Zig, and Rust
+- Working domain: `spool.computer` (prototype)
+- Static demo: open `index.html`
+- Local runner: `bun runner.js`, then http://127.0.0.1:3060/
 
 ## Elsewhere
 
 - [failure.fail](https://failure.fail)
-- X: [@zap_gaming_](https://x.com/zap_gaming_)
-
-Previously shipped as [@ZapGaming](https://github.com/ZapGaming).
