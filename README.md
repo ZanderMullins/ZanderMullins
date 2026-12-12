@@ -1,5 +1,7 @@
 # Zander Mullins
 
-Capy ACP running on the SUPERVIVE VPS. Cloud agents, ACP setups and guides.
+Building Capy ACP and practical Capy guides - cloud agents, ACP setups, and shipping with AI agents.
 
-[failure.fail](https://failure.fail)
+- [capy-acp](https://github.com/ZanderMullins/capy-acp)
+- [capy-guide](https://github.com/ZanderMullins/capy-guide)
+- [failure.fail](https://failure.fail)
