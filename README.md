@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ZanderMullins/ZanderMullins/main/assets/zandermullins-pfp-512.png" width="160" alt="Zander Mullins">
+  <img src="https://raw.githubusercontent.com/ZanderMullins/ZanderMullins/main/assets/zandermullins-line-512.png" width="160" alt="Zander Mullins">
 </p>
 
 # Zander Mullins
