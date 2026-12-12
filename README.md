@@ -1,7 +1,5 @@
 # Zander Mullins
 
-Building Capy ACP and practical Capy guides - cloud agents, ACP setups, and shipping with AI agents.
+Capy ACP — run Capy cloud agents from any ACP editor.
 
-- [capy-acp](https://github.com/ZanderMullins/capy-acp)
-- [capy-guide](https://github.com/ZanderMullins/capy-guide)
-- [failure.fail](https://failure.fail)
+Guides and project notes at [failure.fail](https://failure.fail)
